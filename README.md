@@ -2,7 +2,7 @@
 
 **Contribution Number:** 1 
 **Student:** Mohamed Taha 
-**Issue:** Direct PR
+**Issue:** #11304 https://github.com/medic/cht-core/issues/11304
 **Status:** Phase IV In Progress
 
 ---
@@ -10,7 +10,7 @@
 ## Why I Chose This Issue
 
 I chose this issue because it focuses on a practical reliability problem in backend systems: handling unexpected input and preventing failures caused by unhandled errors. I’m interested in improving the robustness of APIs and learning more about how streaming responses, proxy handlers, and error propagation work in Node.js applications. This issue stood out to me because the fix is straightforward, but it addresses an important user-facing problem where a small oversight can cause requests to fail without a clear response.
-# Contribution [#]: [Issue Title]
+# Contribution #1: Unhandled JSON.parse() errors can cause requests to fail when CouchDB returns invalid JSON.
 
 ---
 
